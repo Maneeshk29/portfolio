@@ -21,4 +21,4 @@ pnpm dev
 
 ## License
 
-[MIT](LICENSE) © Maneeshkumar Lillyprabhu
+[MIT](LICENSE) © Maneeshkumar Lillyprabhu. Built on the portfolio template by Dillion Verma (MIT).
